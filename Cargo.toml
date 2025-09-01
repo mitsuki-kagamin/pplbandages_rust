@@ -1,0 +1,13 @@
+[package]
+name = "pplgbandages_backend_rs"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+actix-web = "4.11.0"
+controllers = { version = "0.1.0", path = "controllers" }
+database_wrapper = { version = "0.1.0", path = "database_wrapper" }
+dotenvy = "0.15.7"
+helpers = { version = "0.1.0", path = "helpers" }
+services = { version = "0.1.0", path = "services" }
+types = { version = "0.1.0", path = "types" }
